@@ -1,0 +1,92 @@
+[
+  {
+    "magac": "Buluug madow",
+    "hex": "#0B2E63",
+    "rgb": [
+      11,
+      46,
+      99
+    ],
+    "cmyk_qiyaas": [
+      89,
+      54,
+      0,
+      61
+    ]
+  },
+  {
+    "magac": "Oranji",
+    "hex": "#FF9F1C",
+    "rgb": [
+      255,
+      159,
+      28
+    ],
+    "cmyk_qiyaas": [
+      0,
+      38,
+      89,
+      0
+    ]
+  },
+  {
+    "magac": "Oranji madow",
+    "hex": "#C75B00",
+    "rgb": [
+      199,
+      91,
+      0
+    ],
+    "cmyk_qiyaas": [
+      0,
+      54,
+      100,
+      22
+    ]
+  },
+  {
+    "magac": "Cawl buluug",
+    "hex": "#4A5B73",
+    "rgb": [
+      74,
+      91,
+      115
+    ],
+    "cmyk_qiyaas": [
+      36,
+      21,
+      0,
+      55
+    ]
+  },
+  {
+    "magac": "Cirro",
+    "hex": "#E9EEF5",
+    "rgb": [
+      233,
+      238,
+      245
+    ],
+    "cmyk_qiyaas": [
+      5,
+      3,
+      0,
+      4
+    ]
+  },
+  {
+    "magac": "Caddaan",
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "cmyk_qiyaas": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

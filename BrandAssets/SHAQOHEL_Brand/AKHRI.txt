@@ -1,0 +1,18 @@
+SHAQOHEL - Brand folder
+
+01_Logo           Logo toosan iyo taagan: SVG, PNG (gadaal la'aan), PDF
+02_Astaan         Astaanta, app icon iyo favicon
+03_Social         Profile, covers, post iyo story
+04_Daabacaad      Kaarka ganacsiga (85x55 mm + 3 mm bleed) iyo warqad A4
+05_Midab_iyo_Far  Midabada iyo farta Poppins
+Hagaha_Astaanta_SHAQOHEL.pdf  Xeerarka isticmaalka
+
+Noocyada midabka
+midab          gadaal cad ama khafiif ah
+caddaan-midab  gadaal madow ama buluug ah
+madow/caddaan  hal midab
+
+Faylasha "la-beddeli-karo" waxay leeyihiin qoraal la tafatiri karo.
+Marka hore ku shub (install) farta Poppins.
+Telefoonka, email-ka, cinwaanka iyo faahfaahinta shaqadu waa tusaale. Beddel.
+CMYK waa qiyaas. Daabacaha ka codso tijaabo midab. PDF-yadu waa RGB.
